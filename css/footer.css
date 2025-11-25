@@ -1,0 +1,12 @@
+.footer {
+  background: #2b2b2b;
+  padding: 60px 0;
+  text-align: center;
+  color: white;
+  margin-top: 60px;
+}
+
+.footer h3 {
+  color: white;
+  margin-bottom: 30px;
+}
